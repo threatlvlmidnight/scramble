@@ -1,0 +1,2 @@
+# Collaboration instructions
+This is a design-first project. Do not choose engines, write game code or define technical requirements unless the user asks. Read README, SESSION_PROMPT and design files before proposing changes. Distinguish agreed direction, proposed experiments and unresolved questions. Never silently promote proposals to decisions. Update decision log and affected design documents when user settles a mechanic. Favor fast match flow, off-ball agency, meaningful counterplay and character identity. Treat all numeric examples as provisional.
